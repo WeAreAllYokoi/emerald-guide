@@ -1,0 +1,11 @@
+{
+  "id": "emerald-guide",
+  "game_id": "emerald-expansion",
+  "display_name": "Player guide",
+  "version": "1.0.0",
+  "authors": ["WeAreAllYokoi"],
+  "minimum_recomp_version": "0.1.0",
+  "short_description": "A guide to Hoenn, in the game's menu.",
+  "description": "Where to go, what's there and how to win the hard battles. Open the game's menu and choose Wiki.",
+  "enabled_by_default": true
+}

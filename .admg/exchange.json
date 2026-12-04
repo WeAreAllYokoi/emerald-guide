@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "weareallyokoi.emerald-guide",
+    "type": "mod",
+    "title": "Player guide",
+    "summary": "Where to go in Hoenn, what's there and how to win the hard battles, in the game's own menu.",
+    "categories": ["other"],
+    "tags": ["guide", "walkthrough"],
+    "license": { "name": "CC-BY-SA-4.0", "file": "LICENSE" },
+    "docs": { "readme": "README.md", "wiki": true, "wikiInGame": true, "issues": true }
+  },
+  "release": {
+    "artifacts": [
+      { "asset": "emerald-guide-{version}.zip", "kind": "mod-package" }
+    ]
+  },
+  "mod": {
+    "packages": [
+      { "asset": "emerald-guide-{version}.zip", "modId": "emerald-guide", "gameId": "emerald-expansion" }
+    ]
+  }
+}

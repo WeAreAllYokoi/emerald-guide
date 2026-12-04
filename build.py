@@ -1,0 +1,228 @@
+# SPDX-License-Identifier: MIT
+"""Builds the guide's wiki pages: the text in pages/, then the lists of what each place has, from the game's own data.
+
+usage: python build.py <Emerald Expansion checkout>
+"""
+
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+from urllib.parse import quote
+
+HERE = Path(__file__).parent
+CC = "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+OUTDOORS = ("MAP_TYPE_ROUTE", "MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_OCEAN_ROUTE")
+
+
+def words(symbol: str, prefix: str = "") -> str:
+    return " ".join(word.capitalize() for word in symbol.removeprefix(prefix).split("_"))
+
+
+class Game:
+    """The game's data, as its source has it."""
+
+    def __init__(self, root: Path):
+        self.root = root
+        self.items = dict(
+            re.findall(r'\[(ITEM_\w+)\]\s*=\s*\{\s*\.name = ITEM_NAME\("([^"]+)"\)', self.read("src/data/items.h"))
+        )
+        machines = self.read("include/constants/tms_hms.h")
+        for kind in ("TM", "HM"):
+            moves = machines.split(f"FOREACH_{kind}(F)")[1].split("#define")[0]
+            for number, move in enumerate(re.findall(r"F\((\w+)\)", moves), 1):
+                self.items[f"ITEM_{kind}_{move}"] = f"{kind}{number:02} {words(move)}"
+        # Some items have an older name too, which the game doesn't show
+        aliases = re.findall(r"(ITEM_\w+)\s*=\s*(ITEM_\w+)", self.read("include/constants/items.h"))
+        self.items = {old: self.items[new] for old, new in aliases if new in self.items} | self.items
+        self.classes = dict(re.findall(r'\[TRAINER_CLASS_(\w+)\] = \{ _\("([^"]+)"\)', self.read("src/battle_main.c")))
+        self.berries = dict(re.findall(r"setberrytree\s+(\w+),\s*(\w+)", self.read("data/scripts/new_game.inc")))
+        party = self.read("src/data/trainers.party")
+        self.parties = dict(re.findall(r"=== (TRAINER_\w+) ===\n(.*?)(?=\n=== |\Z)", party, re.S))
+        group = json.loads(self.read("src/data/wild_encounters.json"))["wild_encounter_groups"][0]
+        self.rates = {field["type"]: field for field in group["fields"]}
+        # Where a map has several, the game starts with the first
+        self.encounters = {entry["map"]: entry for entry in reversed(group["encounters"]) if "map" in entry}
+        self.species = {}
+        for file in sorted((root / "src/data/pokemon/species_info").glob("*.h")):
+            for symbol, body in re.findall(
+                r"\[(SPECIES_\w+)\]\s*=\s*\{(.*?)(?=\n    \[SPECIES_|\Z)", file.read_text(encoding="utf-8"), re.S
+            ):
+                if name := re.search(r'\.speciesName = _\("([^"]+)"\)', body):
+                    self.species[symbol] = name[1]
+
+    def read(self, path: str) -> str:
+        return (self.root / path).read_text(encoding="utf-8")
+
+    def map(self, name: str) -> dict:
+        return json.loads(self.read(f"data/maps/{name}/map.json"))
+
+    def script(self, name: str) -> str:
+        path = self.root / f"data/maps/{name}/scripts.inc"
+        return path.read_text(encoding="utf-8") if path.exists() else ""
+
+    def item(self, symbol: str) -> str:
+        return self.items.get(symbol, words(symbol, "ITEM_")).replace("{POKEBLOCK}", "Pokéblock")
+
+    def pokemon(self, symbol: str) -> str:
+        return self.species.get(symbol) or words(symbol, "SPECIES_")
+
+
+def wild_list(game: Game, kind: str, entry: dict, slots) -> str:
+    """The Pokémon in some of an encounter's slots, the likeliest first."""
+    rates = game.rates[kind]["encounter_rates"]
+    total = sum(rates[slot] for slot in slots)
+    found = {}
+    for slot in slots:
+        mon = entry[kind]["mons"][slot]
+        chance, low, high = found.get(mon["species"], (0, 100, 0))
+        found[mon["species"]] = (chance + rates[slot], min(low, mon["min_level"]), max(high, mon["max_level"]))
+    lines = []
+    for species, (chance, low, high) in sorted(found.items(), key=lambda pair: -pair[1][0]):
+        levels = f"level {low}" if low == high else f"levels {low} to {high}"
+        lines.append(f"- {game.pokemon(species)}: {round(100 * chance / total)}%, {levels}")
+    return "\n".join(lines)
+
+
+def place(name: str, title: str) -> str:
+    """What to call a map on the page for `title`: its floor, after its own name when that isn't the page's."""
+    area, _, part = name.partition("_")
+    letters = re.sub(r"\W", "", title).lower()
+    own = area == "Underwater" or area.lower() in letters
+    return re.sub(r"(?<=[a-z])(?=[A-Z0-9])", " ", part if own else name).replace("_", " ")
+
+
+def wild_sections(game: Game, title: str, maps: list[str]) -> list[tuple[str, str]]:
+    """Each way of finding wild Pokémon, naming the floors when they differ and any place that isn't the page's own."""
+    places = {}
+    for name in maps:
+        data = game.map(name)
+        entry = game.encounters.get(data["id"])
+        if not entry:
+            continue
+        ways = [
+            ("In the grass" if data["map_type"] in OUTDOORS else "Walking", "land_mons", range(12)),
+            ("Underwater" if data["map_type"] == "MAP_TYPE_UNDERWATER" else "Surfing", "water_mons", range(5)),
+            ("Rock Smash", "rock_smash_mons", range(5)),
+        ]
+        ways += [(words(rod), "fishing_mons", slots) for rod, slots in game.rates["fishing_mons"]["groups"].items()]
+        for way, kind, slots in ways:
+            if kind in entry:
+                places.setdefault((way, wild_list(game, kind, entry, slots)), []).append(name)
+    lists = Counter(way for way, _ in places)
+    sections = []
+    for (way, text), names in places.items():
+        elsewhere = any(place(name, title) == place(name, "") for name in names if "Underwater" not in name)
+        where = ", ".join(filter(None, (place(name, title) for name in names)))
+        sections.append(
+            (f"Wild Pokémon: {way}" + (f" ({where})" if where and (lists[way] > 1 or elsewhere) else ""), text)
+        )
+    return sections
+
+
+def trainer(game: Game, symbol: str) -> str | None:
+    party = game.parties.get(symbol)
+    if not party:
+        return None
+
+    def field(name: str) -> str:
+        found = re.search(rf"^{name}: (.*)$", party, re.M)
+        return found[1] if found else ""
+
+    team = []
+    for block in party.split("\n\n")[1:]:
+        first = block.strip().split("\n")[0]
+        if first and not first.startswith("/*"):
+            level = re.search(r"^Level: (\d+)", block, re.M)
+            team.append(f"{re.sub(r' *(@|[(]).*', '', first)} (level {level[1] if level else '?'})")
+    if not team:
+        return None
+    job = field("Class")
+    job = (
+        game.classes.get(job.upper().replace(" ", "_"), job)
+        .replace("{PKMN}", "POKéMON")
+        .title()
+        .replace(" And ", " and ")
+    )
+    starter = re.search(r"_(TREECKO|TORCHIC|MUDKIP)$", symbol)
+    chosen = f" (if you chose {starter[1].capitalize()})" if starter else ""
+    return f"{job} {field('Name').title()}{chosen}: {', '.join(team)}"
+
+
+def shop_items(script: str) -> list[str]:
+    stock = []
+    for label in re.findall(r"^\s+pokemart\s+(\w+)", script, re.M):
+        shelf = script.split(label + ":")[-1].split("pokemartlistend")[0]
+        stock += [item for item in re.findall(r"\.4byte (ITEM_\w+)", shelf) if item != "ITEM_NONE"]
+    return stock
+
+
+def gifts(game: Game, script: str) -> list[str]:
+    given = re.findall(r"^\s+giveitem\s+(ITEM_\w+)", script, re.M)
+    # An e-Reader's items can't be had any more
+    return [game.item(item) for item in given if not item.endswith("_E_READER")]
+
+
+def place_lists(game: Game, page: dict) -> dict[str, list[str]]:
+    lists = {
+        name: []
+        for name in ("Trainers", "Items on the ground", "Hidden items", "Items from people", "Berry trees", "Shop")
+    }
+    for name in page["maps"]:
+        data, script = game.map(name), game.script(name)
+        battles = re.findall(r"trainerbattle_(?!rematch)\w+\s+(TRAINER_\w+)", script)
+        for pair in re.findall(r"multi_2_vs_2 (TRAINER_\w+), \w+, (TRAINER_\w+)", script):
+            battles += pair
+        teams = (trainer(game, symbol) for symbol in battles if not re.search(page.get("without", "^$"), symbol))
+        lists["Trainers"] += filter(None, teams)
+        for thing in data.get("object_events", []):
+            value = thing.get("trainer_sight_or_berry_tree_id", "")
+            if thing.get("graphics_id") == "OBJ_EVENT_GFX_ITEM_BALL" and value.startswith("ITEM_"):
+                lists["Items on the ground"].append(game.item(value))
+            if thing.get("graphics_id") == "OBJ_EVENT_GFX_BERRY_TREE" and value in game.berries:
+                lists["Berry trees"].append(words(game.berries[value], "BERRY_ID_") + " Berry")
+        hidden = (sign["item"] for sign in data.get("bg_events", []) if sign["type"] == "hidden_item")
+        lists["Hidden items"] += map(game.item, hidden)
+        lists["Items from people"] += gifts(game, script)
+        lists["Shop"] += map(game.item, shop_items(script))
+    for path in page.get("scripts", []):
+        lists["Items from people"] += gifts(game, game.read(path))
+    return lists
+
+
+def build(game: Game) -> int:
+    pages = json.loads((HERE / "pages.json").read_text(encoding="utf-8"))
+    for page in pages:
+        file = page["title"].replace(" ", "-") + ".md"
+        sections = wild_sections(game, page["title"], page["maps"])
+        for name, rows in place_lists(game, page).items():
+            if rows:
+                sections.append((name, "\n".join(f"- {row}" for row in dict.fromkeys(rows))))
+        sources = " and ".join(
+            f"[{source}](https://strategywiki.org/wiki/{quote(source.replace(' ', '_'), safe='/')})"
+            for source in page["sources"]
+        )
+        sections.append(("Credits", f"This page's walkthrough is adapted from StrategyWiki's {sources} under {CC}."))
+        text = (HERE / "pages" / file).read_text(encoding="utf-8").strip()
+        text += "".join(f"\n\n## {name}\n{body}" for name, body in sections)
+        write(file, text)
+    links = "\n".join(f"- [[{page['title']}]]" for page in pages)
+    write("_Sidebar.md", f"- [[Home]]\n{links}")
+    intro = (
+        "Places are listed in roughly the order the story reaches them. "
+        "The lists of wild Pokémon, trainers, items and shops come from the game itself."
+    )
+    write("Home.md", f"{intro}\n\n{links}")
+    return len(pages)
+
+
+def write(file: str, text: str) -> None:
+    (HERE / "wiki").mkdir(exist_ok=True)
+    (HERE / "wiki" / file).write_text(text + "\n", encoding="utf-8", newline="\n")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    print(build(Game(Path(sys.argv[1]))), "pages")
