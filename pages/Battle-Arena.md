@@ -4,7 +4,7 @@ The Battle Arena runs a Set KO Tourney: three-on-three single battles where a re
 
 One Pokémon from each side fights at a time. You can't switch until your Pokémon faints, and neither can your opponent. A matchup ends when one Pokémon faints. If neither has fainted after three turns, the referee stops it and judges.
 
-The referee scores three areas. Mind rewards attacking moves and takes points off for stalling moves like Protect. Skill rewards landed hits and takes points off for a miss. Body compares the HP each Pokémon has left with the HP it started the matchup with. The better Pokémon in each area gets a circle worth two points, a tie gets a triangle worth one, and the worse gets an X worth none. The Pokémon with fewer total points faints. If the totals are equal, both faint.
+The referee scores three areas. Mind rewards attacking moves and takes points off for stalling moves like Protect. Skill rewards moves that work, super effective hits twice as much. It takes a point off for a hit that's not very effective, and two for a miss or a move that doesn't affect the foe. Body compares the HP each Pokémon has left with the HP it started the matchup with. The better Pokémon in each area gets a circle worth two points, a tie gets a triangle worth one, and the worse gets an X worth none. The Pokémon with fewer total points faints. If the totals are equal, both faint.
 
 ## Streaks
 
