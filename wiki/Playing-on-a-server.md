@@ -14,6 +14,14 @@ The first time, you start a new adventure in [[Littleroot Town]]. After that you
 
 If you know a server's address, open the Dedicated Servers tab on the game's page, choose Join by address and type it in as its owner gives it.
 
+## When a server is full
+
+A full server shows how many players are waiting, if any, and its button says Join queue. Click it to wait in the server's queue: the game window says where you are in it ("You're 3rd in the queue.", then "You're next.") and your adventure starts by itself when a place frees up. If the window isn't in front then, its button on the taskbar flashes. To stop waiting, choose Leave the queue; the game asks first, because you lose your place. When the queue is full too, or the server has no queue, the button says Full.
+
+If your connection drops while you wait, the game window reconnects by itself and shows how long your place is kept. If it can't get back in time, you lose your place and can join the queue again.
+
+Unless its owner has turned this off, while players are waiting the server doesn't keep a place for someone who has stopped playing. If you press nothing for a long while, you're told a minute before you leave; press any button to stay. Otherwise your game is saved and you leave the server, as if you had quit. This never happens in a battle or a trade.
+
 ## If the connection drops
 
-Your game waits for you on the server for as long as its rules say under After a drop, so you can come back to it. The game window tries to reconnect by itself and shows how long is left. In a battle with another player, it shows how long you have before you lose the battle. If you've already used up your chances to come back, you lose it straight away.
+Your game, and your place on the server, wait for you for as long as its rules say under After a drop, so you can come back to it without queueing. The game window tries to reconnect by itself and shows how long is left. In a battle with another player, it shows how long you have before you lose the battle. If you've already used up your chances to come back, you lose it straight away.
