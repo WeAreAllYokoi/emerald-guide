@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Playing on a server]]
 - [[Littleroot Town]]
 - [[Route 101]]
 - [[Oldale Town]]

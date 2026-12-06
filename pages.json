@@ -84,5 +84,6 @@
   {"title": "Battle Arena", "sources": ["Pokémon Emerald/Battle Arena"], "maps": ["BattleFrontier_BattleArenaBattleRoom", "BattleFrontier_BattleArenaCorridor", "BattleFrontier_BattleArenaLobby"]},
   {"title": "Battle Factory", "sources": ["Pokémon Emerald/Battle Factory"], "maps": ["BattleFrontier_BattleFactoryBattleRoom", "BattleFrontier_BattleFactoryLobby", "BattleFrontier_BattleFactoryPreBattleRoom"]},
   {"title": "Battle Pike", "sources": ["Pokémon Emerald/Battle Pike"], "maps": ["BattleFrontier_BattlePikeCorridor", "BattleFrontier_BattlePikeLobby", "BattleFrontier_BattlePikeRoomFinal", "BattleFrontier_BattlePikeRoomNormal", "BattleFrontier_BattlePikeRoomWildMons", "BattleFrontier_BattlePikeThreePathRoom"]},
-  {"title": "Battle Pyramid", "sources": ["Pokémon Emerald/Battle Pyramid"], "maps": ["BattleFrontier_BattlePyramidFloor", "BattleFrontier_BattlePyramidLobby", "BattleFrontier_BattlePyramidTop"]}
+  {"title": "Battle Pyramid", "sources": ["Pokémon Emerald/Battle Pyramid"], "maps": ["BattleFrontier_BattlePyramidFloor", "BattleFrontier_BattlePyramidLobby", "BattleFrontier_BattlePyramidTop"]},
+  {"title": "Playing on a server", "sources": [], "maps": []}
 ]

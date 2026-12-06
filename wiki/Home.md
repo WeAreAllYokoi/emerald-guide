@@ -1,3 +1,5 @@
+- [[Playing on a server]]
+
 Places are listed in roughly the order the story reaches them. The lists of wild Pokémon, trainers, items and shops come from the game itself.
 
 - [[Littleroot Town]]

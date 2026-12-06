@@ -199,21 +199,25 @@ def build(game: Game) -> int:
         for name, rows in place_lists(game, page).items():
             if rows:
                 sections.append((name, "\n".join(f"- {row}" for row in dict.fromkeys(rows))))
-        sources = " and ".join(
-            f"[{source}](https://strategywiki.org/wiki/{quote(source.replace(' ', '_'), safe='/')})"
-            for source in page["sources"]
-        )
-        sections.append(("Credits", f"This page's walkthrough is adapted from StrategyWiki's {sources} under {CC}."))
+        if page["sources"]:
+            sources = " and ".join(
+                f"[{source}](https://strategywiki.org/wiki/{quote(source.replace(' ', '_'), safe='/')})"
+                for source in page["sources"]
+            )
+            credit = f"This page's walkthrough is adapted from StrategyWiki's {sources} under {CC}."
+            sections.append(("Credits", credit))
         text = (HERE / "pages" / file).read_text(encoding="utf-8").strip()
         text += "".join(f"\n\n## {name}\n{body}" for name, body in sections)
         write(file, text)
-    links = "\n".join(f"- [[{page['title']}]]" for page in pages)
-    write("_Sidebar.md", f"- [[Home]]\n{links}")
+    # Pages about playing rather than about a place come first, ahead of the places in story order.
+    others = "\n".join(f"- [[{page['title']}]]" for page in pages if not page["maps"])
+    places = "\n".join(f"- [[{page['title']}]]" for page in pages if page["maps"])
+    write("_Sidebar.md", f"- [[Home]]\n{others}\n{places}")
     intro = (
         "Places are listed in roughly the order the story reaches them. "
         "The lists of wild Pokémon, trainers, items and shops come from the game itself."
     )
-    write("Home.md", f"{intro}\n\n{links}")
+    write("Home.md", f"{others}\n\n{intro}\n\n{places}")
     return len(pages)
 
 

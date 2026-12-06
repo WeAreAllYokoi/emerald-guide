@@ -1,7 +1,7 @@
 # Player guide
 
 A guide to Hoenn for Emerald Expansion on ADMG-101, for reading while you play. It covers the story from Littleroot Town to the
-Battle Frontier: where to go, what each place has and how to win the hard battles. To open it, install the mod from ADMG Exchange,
+Battle Frontier: where to go, what each place has and how to win the hard battles, and how to play on a game server. To open it, install the mod from ADMG Exchange,
 then choose Wiki in the game's menu. You can also read it on [GitHub](https://github.com/WeAreAllYokoi/emerald-guide/wiki).
 
 Found a mistake? Please [open an issue](https://github.com/WeAreAllYokoi/emerald-guide/issues).
@@ -22,6 +22,6 @@ each one covers and where its text came from.
 ## License
 
 The guide is under [CC BY-SA 4.0](LICENSE). It's adapted from StrategyWiki's guides to Pokémon Ruby and Sapphire and to Pokémon
-Emerald, and each page links to the one it came from. `build.py` is under the [MIT license](LICENSE-MIT).
+Emerald, and each page adapted from one links to it. `build.py` is under the [MIT license](LICENSE-MIT).
 
 Pokémon is a trademark of Nintendo, and this project isn't affiliated with Nintendo, Game Freak or The Pokémon Company.
