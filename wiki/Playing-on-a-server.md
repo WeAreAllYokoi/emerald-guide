@@ -8,7 +8,7 @@ Click the star beside a server, or Add on its page, to add it to your list; join
 
 ## Joining
 
-You need to be signed in to your ADMG-101 account, and the launcher must have prepared your game at the server's build. If the server runs build 44, download `emerald-expansion-build-44.bps` from [its release](https://github.com/WeAreAllYokoi/pokeemerald-expansion/releases/tag/build-44). Then in the launcher choose Add Game, then Add ROM files…, pick both the patch and your own Pokémon Emerald (USA, Europe) ROM, and click Continue. Click Join. If the server uses mods you haven't downloaded for it, or other versions of them, the launcher shows them with their download size and asks first.
+You need to be signed in to your ADMG-101 account, and the launcher must have prepared your game at the server's build. If the server runs build 45, download `emerald-expansion-build-45.bps` from [its release](https://github.com/WeAreAllYokoi/pokeemerald-expansion/releases/tag/build-45). Then in the launcher choose Add Game, then Add ROM files…, pick both the patch and your own Pokémon Emerald (USA, Europe) ROM, and click Continue. Click Join. If the server uses mods you haven't downloaded for it, or other versions of them, the launcher shows them with their download size and asks first.
 
 The first time, you start a new adventure in [[Littleroot Town]]. After that you go back to where your game was last saved, since the server saves it for you as you play, or to your game itself if it's still waiting for you after a drop. If the server lets you have more than one character and you already have one, the launcher asks which to play, or lets you start a new one while you have room.
 
