@@ -210,14 +210,15 @@ def build(game: Game) -> int:
         text += "".join(f"\n\n## {name}\n{body}" for name, body in sections)
         write(file, text)
     # Pages about playing rather than about a place come first, ahead of the places in story order.
+    # When there are none, they add nothing, so no empty lines are left where their list would be.
     others = "\n".join(f"- [[{page['title']}]]" for page in pages if not page["maps"])
     places = "\n".join(f"- [[{page['title']}]]" for page in pages if page["maps"])
-    write("_Sidebar.md", f"- [[Home]]\n{others}\n{places}")
+    write("_Sidebar.md", "- [[Home]]\n" + (f"{others}\n" if others else "") + places)
     intro = (
         "Places are listed in roughly the order the story reaches them. "
         "The lists of wild Pokémon, trainers, items and shops come from the game itself."
     )
-    write("Home.md", f"{others}\n\n{intro}\n\n{places}")
+    write("Home.md", (f"{others}\n\n" if others else "") + f"{intro}\n\n{places}")
     return len(pages)
 
 

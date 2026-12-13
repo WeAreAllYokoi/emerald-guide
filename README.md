@@ -1,7 +1,7 @@
 # Player guide
 
 A guide to Hoenn for Emerald Expansion on ADMG-101, for reading while you play. It covers the story from Littleroot Town to the
-Battle Frontier: where to go, what each place has and how to win the hard battles, and how to play on a game server. To open it, install the mod from ADMG Exchange,
+Battle Frontier: where to go, what each place has and how to win the hard battles. To open it, install the mod from ADMG Exchange,
 then choose Wiki in the game's menu. You can also read it on [GitHub](https://github.com/WeAreAllYokoi/emerald-guide/wiki).
 
 Found a mistake? Please [open an issue](https://github.com/WeAreAllYokoi/emerald-guide/issues).
