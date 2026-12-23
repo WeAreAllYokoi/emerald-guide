@@ -1,5 +1,9 @@
 Mossdeep is an island city east of [[Route 124]]. It has the seventh Gym, a Space Center and Steven's house.
 
+## Getting there
+
+From [[Lilycove City]], Surf east across [[Route 124]]. The story sends you here after the [[Team Aqua Hideout]].
+
 ## Around town
 
 A fisherman in the house east of the Gym gives you the Super Rod. A boy outside Steven's house gives you a King's Rock if you say yes. On the west shore, a Black Belt teaches Dynamic Punch. A man on the Space Center 1F gives you a Sun Stone.

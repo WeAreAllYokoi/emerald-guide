@@ -12,6 +12,13 @@ from pathlib import Path
 from urllib.parse import quote
 
 HERE = Path(__file__).parent
+# In the mod's package, so players have the pages with the mod
+WIKI = HERE / "mod" / "wiki"
+# If you make a guide of your own from this one, keep this line and add that you changed it
+CREDIT = (
+    "This is the [player guide](https://github.com/WeAreAllYokoi/emerald-guide) by WeAreAllYokoi, under "
+    "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
+)
 CC = "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
 OUTDOORS = ("MAP_TYPE_ROUTE", "MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_OCEAN_ROUTE")
 
@@ -218,13 +225,13 @@ def build(game: Game) -> int:
         "Places are listed in roughly the order the story reaches them. "
         "The lists of wild Pokémon, trainers, items and shops come from the game itself."
     )
-    write("Home.md", (f"{others}\n\n" if others else "") + f"{intro}\n\n{places}")
+    write("Home.md", (f"{others}\n\n" if others else "") + f"{intro}\n\n{places}\n\n## Credits\n{CREDIT}")
     return len(pages)
 
 
 def write(file: str, text: str) -> None:
-    (HERE / "wiki").mkdir(exist_ok=True)
-    (HERE / "wiki" / file).write_text(text + "\n", encoding="utf-8", newline="\n")
+    WIKI.mkdir(exist_ok=True)
+    (WIKI / file).write_text(text + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

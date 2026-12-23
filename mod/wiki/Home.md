@@ -86,3 +86,6 @@ Places are listed in roughly the order the story reaches them. The lists of wild
 - [[Battle Factory]]
 - [[Battle Pike]]
 - [[Battle Pyramid]]
+
+## Credits
+This is the [player guide](https://github.com/WeAreAllYokoi/emerald-guide) by WeAreAllYokoi, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

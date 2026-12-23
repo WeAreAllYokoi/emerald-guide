@@ -8,7 +8,7 @@
     "categories": ["other"],
     "tags": ["guide", "walkthrough"],
     "license": { "name": "CC-BY-SA-4.0", "file": "LICENSE" },
-    "docs": { "readme": "README.md", "wiki": true, "wikiInGame": true, "issues": true }
+    "docs": { "readme": "README.md", "wiki": true, "issues": true }
   },
   "release": {
     "artifacts": [
