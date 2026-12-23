@@ -6,6 +6,22 @@ then choose Wiki in the game's menu. You can also read it on [GitHub](https://gi
 
 Found a mistake? Please [open an issue](https://github.com/WeAreAllYokoi/emerald-guide/issues).
 
+## What it shows
+
+This is a working example for romhackers: a guide your players read inside the game. It needs no C# and no SDK.
+
+- **A GitHub wiki becomes a menu page.** `mod/mod.json` is the whole mod. In `.admg/exchange.json`, `wiki` and `wikiInGame`
+  tell ADMG-101 to offer this repository's wiki in the game's menu, once the mod is installed from ADMG Exchange.
+- **Lists that come from the game's source.** `build.py`, the place to look first, reads the wild Pokémon, trainers, items
+  and shops, and writes them into `wiki` with the text from `pages`.
+- **Releases made by GitHub.** `.github/workflows/release.yml` builds the mod from a version tag, ready for ADMG Exchange.
+
+The lists match build 47 of Emerald Expansion. They come from the source, so they don't show what a mod changes while the
+game runs.
+
+ADMG-101 and ADMG Exchange aren't public yet, so for now you can read the guide on GitHub but not in the game. `build.py`
+works today.
+
 ## Changing the guide
 
 The text of each page is in `pages`. The lists of wild Pokémon, trainers, items and shops come from the game's source, so
