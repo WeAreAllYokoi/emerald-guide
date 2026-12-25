@@ -1,4 +1,5 @@
 [
+  {"title": "Good to Know", "sources": [], "maps": []},
   {"title": "Littleroot Town", "sources": ["Pokémon Ruby and Sapphire/Littleroot Town"], "maps": ["LittlerootTown", "LittlerootTown_BrendansHouse_1F", "LittlerootTown_BrendansHouse_2F", "LittlerootTown_MaysHouse_1F", "LittlerootTown_MaysHouse_2F", "LittlerootTown_ProfessorBirchsLab"], "scripts": ["data/scripts/players_house.inc"]},
   {"title": "Route 101", "sources": ["Pokémon Ruby and Sapphire/Route 101"], "maps": ["Route101"]},
   {"title": "Oldale Town", "sources": ["Pokémon Ruby and Sapphire/Oldale Town"], "maps": ["OldaleTown", "OldaleTown_House1", "OldaleTown_House2", "OldaleTown_Mart", "OldaleTown_PokemonCenter_1F", "OldaleTown_PokemonCenter_2F"]},

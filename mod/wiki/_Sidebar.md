@@ -1,4 +1,5 @@
 - [[Home]]
+- [[Good to Know]]
 - [[Littleroot Town]]
 - [[Route 101]]
 - [[Oldale Town]]

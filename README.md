@@ -13,8 +13,8 @@ This is a working example for romhackers: a guide your players read inside the g
 - **A folder of text becomes a menu page.** The mod is `mod/mod.json` and the Markdown pages in `mod/wiki`. ADMG-101 offers
   the `wiki` folder of any mod in the game's menu, with no connection and nothing public.
 - **Help reads it too.** On a game server with [Trainer Companion](https://github.com/WeAreAllYokoi/trainer-companion),
-  players ask in the chat, and it answers from these pages with a link to the right one. Game servers run our numbered
-  builds for now.
+  players ask in the chat, and it answers from these pages with a link to the right one. "Good to Know" has what it
+  tells players who ask something general, such as how rare shinies are. Game servers run our numbered builds for now.
 - **Lists that come from the game's source.** `build.py`, the place to look first, reads the wild Pokémon, trainers, items
   and shops, and writes them into `mod/wiki` with the text from `pages`.
 - **Releases made by GitHub.** `.github/workflows/release.yml` builds the mod from a version tag, ready for ADMG Exchange.
@@ -62,11 +62,12 @@ yours to check and change. Nothing has to be public: the pages travel inside a m
    python build.py C:\path\to\your-game
    ```
 
-5. Read the pages in `mod/wiki`, and correct the text in `pages` wherever your game differs. Build again after each change.
+5. Read the pages in `mod/wiki`, and correct the text in `pages` wherever your game differs. `Good-to-Know.md` needs it
+   too: its odds, gifts and Pokédex sizes were checked by hand. Build again after each change.
 6. Package it, with the version that `mod/mod.json` has. The zip is in `dist`:
 
    ```powershell
-   python .admg/package.py build --version 1.0.0
+   python .admg/package.py build --version 1.1.0
    ```
 
 7. Give your players the zip. They install it in the launcher, in your game's Mods tab, and open it from the game's menu,
