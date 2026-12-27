@@ -19,7 +19,7 @@ This is a working example for romhackers: a guide your players read inside the g
   and shops, and writes them into `mod/wiki` with the text from `pages`.
 - **Releases made by GitHub.** `.github/workflows/release.yml` builds the mod from a version tag, ready for ADMG Exchange.
 
-The lists match build 47 of Emerald Expansion. They come from the source, so they don't show what a mod changes while the
+The lists match build 48 of Emerald Expansion. They come from the source, so they don't show what a mod changes while the
 game runs.
 
 ## Changing the guide
