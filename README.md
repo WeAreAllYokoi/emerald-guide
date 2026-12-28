@@ -14,7 +14,7 @@ This is a working example for romhackers: a guide your players read inside the g
   the `wiki` folder of any mod in the game's menu, with no connection and nothing public.
 - **Help reads it too.** On a game server with [Trainer Companion](https://github.com/WeAreAllYokoi/trainer-companion),
   players ask in the chat, and it answers from these pages with a link to the right one. "Good to Know" has what it
-  tells players who ask something general, such as how rare shinies are. Game servers run our numbered builds for now.
+  tells players who ask something general, such as how rare shinies are.
 - **Lists that come from the game's source.** `build.py`, the place to look first, reads the wild Pokémon, trainers, items
   and shops, and writes them into `mod/wiki` with the text from `pages`.
 - **Releases made by GitHub.** `.github/workflows/release.yml` builds the mod from a version tag, ready for ADMG Exchange.
@@ -47,7 +47,8 @@ yours to check and change. Nothing has to be public: the pages travel inside a m
    - In `mod/mod.json`, change `id`, the name, the authors and the descriptions. Set `game_id` to your hack's permanent id,
      the `id` line in its
      [`admg-meta.txt`](https://github.com/WeAreAllYokoi/pokeemerald-expansion/blob/admg-101/tools/admg101/admg-meta.example.txt).
-     With another game's id, the guide won't load in yours.
+     If you leave `emerald-expansion` there, the guide is for Emerald Expansion, and it loads in your hack only if the
+     hack's ROM describes its build.
    - In `.admg/exchange.json`, set `modId` and `gameId` to the same two ids, change `asset` (it's there twice), and change the
      project's `id`, `title` and `summary`. The packaging below needs them even if you never publish.
    - In `build.py`, keep the line in `CREDIT` and add that you changed the guide. It shows on the front page.
@@ -73,8 +74,9 @@ yours to check and change. Nothing has to be public: the pages travel inside a m
 7. Give your players the zip. They install it in the launcher, in your game's Mods tab, and open it from the game's menu,
    under Wiki. Or publish it on ADMG Exchange, as below.
 
-ADMG-101's game servers run our numbered builds of Emerald Expansion for now, and not a hack yet. So a server can't send
-your guide to players, and Trainer Companion can't answer from it.
+A [game server for your
+hack](https://github.com/ADMG-101/ADMG-101/wiki/Hosting-more-servers#a-server-for-your-rom-hack) sends your guide to
+its players. Put the zip in the server's `mods` folder and start the server again.
 
 If you already have a mod, you can put the `wiki` folder in its package instead of making another one.
 
