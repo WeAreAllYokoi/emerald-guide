@@ -15,33 +15,37 @@ Give Steven the letter, and he gives you TM47 Steel Wing. He also registers hims
 Come back once you have the Mach Bike from [[Mauville City]]. It can climb the sandy slope on B1F, and it's fast enough to cross the cracked floor before it gives way.
 
 ## Wild Pokémon: Walking (1F)
-- Makuhita: 50%, levels 6 to 10
-- Zubat: 30%, levels 7 to 8
+- Makuhita: 48%, levels 6 to 10
+- Zubat: 28%, levels 7 to 8
 - Abra: 10%, level 8
 - Geodude: 10%, levels 6 to 9
+- Woobat: 5%, levels 6 to 10
 
 ## Wild Pokémon: Walking (B1F)
-- Aron: 40%, levels 9 to 11
-- Zubat: 30%, levels 9 to 10
+- Aron: 38%, levels 9 to 11
+- Zubat: 28%, levels 9 to 10
 - Abra: 10%, level 9
 - Makuhita: 10%, levels 10 to 11
 - Sableye: 10%, levels 9 to 11
+- Tynamo: 5%, levels 9 to 11
 
 ## Wild Pokémon: Walking (B2F)
-- Aron: 40%, levels 10 to 12
-- Zubat: 30%, levels 10 to 11
-- Sableye: 20%, levels 10 to 12
+- Aron: 38%, levels 10 to 12
+- Zubat: 28%, levels 10 to 11
+- Sableye: 19%, levels 10 to 12
 - Abra: 10%, level 10
+- Tynamo: 5%, levels 10 to 12
 
 ## Wild Pokémon: Rock Smash
 - Geodude: 70%, levels 5 to 20
 - Nosepass: 30%, levels 10 to 20
 
 ## Wild Pokémon: Walking (Stevens Room)
-- Makuhita: 50%, levels 6 to 10
-- Zubat: 30%, levels 7 to 8
+- Makuhita: 48%, levels 6 to 10
+- Zubat: 28%, levels 7 to 8
 - Abra: 10%, level 8
 - Aron: 10%, levels 7 to 8
+- Woobat: 5%, levels 6 to 10
 
 ## Items on the ground
 - Escape Rope

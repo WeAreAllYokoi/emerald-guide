@@ -8,10 +8,16 @@ Surf west from [[Pacifidlog Town]] and let the current carry you. When you reach
 
 The trainers here are around level 33, and several of them are packed close together. Sailor Kelvin's Machoke and Spheal are a mixed pair, and Black Belt Hitoshi's Machoke can hit hard. Heal in Slateport before you head back east.
 
-## Wild Pokémon: Surfing
+## Wild Pokémon: Surfing, morning, day and evening
 - Tentacool: 60%, levels 5 to 35
 - Wingull: 35%, levels 10 to 30
 - Pelipper: 5%, levels 25 to 30
+
+## Wild Pokémon: Surfing, night
+- Tentacool: 59%, levels 5 to 35
+- Wingull: 35%, levels 10 to 30
+- Pelipper: 5%, levels 25 to 30
+- Dhelmise: 1%, levels 5 to 35
 
 ## Wild Pokémon: Old Rod
 - Magikarp: 70%, levels 5 to 10

@@ -13,7 +13,9 @@ Later, enter from the Verdanturf Town side. Rocks block the way. Use Rock Smash 
 With the tunnel open, you can walk straight between Rustboro City and Verdanturf Town.
 
 ## Wild Pokémon: Walking
-- Whismur: 100%, levels 5 to 8
+- Whismur: 90%, levels 5 to 8
+- Timburr: 5%, levels 5 to 8
+- Woobat: 5%, levels 5 to 8
 
 ## Trainers
 - Team Aqua Grunt: Poochyena (level 11)

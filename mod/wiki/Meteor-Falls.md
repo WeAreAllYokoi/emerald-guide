@@ -16,9 +16,14 @@ Bagon lives in the lowest room of the cave.
 
 After you become Champion, a cave in the first room opens. Steven waits inside. He uses six Pokémon, all level 75 or higher, so bring a full team and plenty of healing items. You can battle him once.
 
-## Wild Pokémon: Walking (1F 1R)
+## Wild Pokémon: Walking, morning, day and evening (1F 1R)
 - Zubat: 80%, levels 14 to 20
 - Solrock: 20%, levels 14 to 18
+
+## Wild Pokémon: Walking, night (1F 1R)
+- Zubat: 76%, levels 14 to 20
+- Solrock: 19%, levels 14 to 18
+- Lunatone: 5%, levels 14 to 20
 
 ## Wild Pokémon: Surfing (1F 1R)
 - Zubat: 90%, levels 5 to 35

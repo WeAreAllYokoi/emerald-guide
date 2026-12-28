@@ -15,30 +15,36 @@ The Cooltrainers here are around level 42 to 45. Their battles are good practice
 After you enter the Hall of Fame, Wally waits at the north exit for a rematch.
 
 ## Wild Pokémon: Walking (1F)
-- Golbat: 25%, levels 38 to 40
-- Hariyama: 25%, levels 38 to 40
-- Lairon: 10%, level 40
-- Loudred: 10%, level 40
-- Zubat: 10%, level 36
-- Makuhita: 10%, level 36
+- Golbat: 23%, levels 38 to 40
+- Hariyama: 23%, levels 38 to 40
+- Lairon: 9%, level 40
+- Loudred: 9%, level 40
+- Zubat: 9%, level 36
+- Makuhita: 9%, level 36
+- Durant: 5%, levels 36 to 40
 - Aron: 5%, level 36
 - Whismur: 5%, level 36
+- Heatmor: 2%, levels 36 to 40
 
 ## Wild Pokémon: Walking (B1F)
-- Golbat: 35%, levels 38 to 42
-- Hariyama: 35%, levels 38 to 42
-- Lairon: 25%, levels 40 to 42
+- Golbat: 33%, levels 38 to 42
+- Hariyama: 33%, levels 38 to 42
+- Lairon: 23%, levels 40 to 42
+- Durant: 5%, levels 38 to 42
 - Mawile: 5%, level 38
+- Heatmor: 2%, levels 38 to 42
 
 ## Wild Pokémon: Rock Smash
 - Graveler: 70%, levels 30 to 40
 - Geodude: 30%, levels 30 to 40
 
 ## Wild Pokémon: Walking (B2F)
-- Golbat: 35%, levels 40 to 44
-- Sableye: 35%, levels 40 to 44
-- Lairon: 25%, levels 40 to 44
+- Golbat: 33%, levels 40 to 44
+- Sableye: 33%, levels 40 to 44
+- Lairon: 23%, levels 40 to 44
+- Durant: 5%, levels 40 to 44
 - Mawile: 5%, levels 42 to 44
+- Heatmor: 2%, levels 40 to 44
 
 ## Wild Pokémon: Surfing
 - Golbat: 100%, levels 25 to 40

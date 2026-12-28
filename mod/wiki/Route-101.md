@@ -8,7 +8,13 @@ Walk north from Littleroot and you'll find Professor Birch running from a wild Z
 
 Once you have Poké Balls, come back here to catch your first Pokémon. Wurmple evolves at level 7, and a hidden value decides whether it becomes Silcoon or Cascoon, so you can't choose.
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning and day
+- Wurmple: 43%, levels 2 to 3
+- Poochyena: 43%, levels 2 to 3
+- Zigzagoon: 10%, levels 2 to 3
+- Fletchling: 5%, levels 2 to 3
+
+## Wild Pokémon: In the grass, evening and night
 - Wurmple: 45%, levels 2 to 3
 - Poochyena: 45%, levels 2 to 3
 - Zigzagoon: 10%, levels 2 to 3

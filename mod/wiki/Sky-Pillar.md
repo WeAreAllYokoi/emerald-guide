@@ -17,17 +17,19 @@ Rayquaza is at the top, level 70. Save before you talk to it, because if you def
 Catching Rayquaza is optional. The rest of the game doesn't need it, so come back whenever you want a strong Dragon.
 
 ## Wild Pokémon: Walking (1F, 3F)
-- Sableye: 30%, levels 33 to 34
-- Golbat: 30%, levels 34 to 35
-- Claydol: 25%, levels 36 to 38
+- Sableye: 29%, levels 33 to 34
+- Golbat: 29%, levels 34 to 35
+- Claydol: 24%, levels 36 to 38
 - Banette: 15%, levels 37 to 38
+- Sigilyph: 2%, levels 33 to 38
 
 ## Wild Pokémon: Walking (5F)
-- Sableye: 30%, levels 33 to 34
-- Golbat: 30%, levels 34 to 35
+- Sableye: 29%, levels 33 to 34
+- Golbat: 29%, levels 34 to 35
 - Claydol: 19%, levels 36 to 37
 - Banette: 15%, levels 37 to 38
 - Altaria: 6%, levels 38 to 39
+- Sigilyph: 2%, levels 33 to 39
 
 ## Credits
 This page's walkthrough is adapted from StrategyWiki's [Pokémon Ruby and Sapphire/Sky Pillar](https://strategywiki.org/wiki/Pok%C3%A9mon_Ruby_and_Sapphire/Sky_Pillar) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -14,17 +14,40 @@ The route continues south to the berry plots and the Ancient Tomb. A woman by th
 
 The tomb's door stays shut until you open it with the puzzle in [[Capturing the Regis]]. Inside is Registeel at level 40, so bring a team that can take hits.
 
-## Wild Pokémon: In the grass
-- Mightyena: 30%, levels 25 to 27
-- Oddish: 25%, levels 25 to 27
-- Poochyena: 20%, level 25
-- Marill: 15%, levels 25 to 27
+## Wild Pokémon: In the grass, morning and day
+- Mightyena: 28%, levels 25 to 27
+- Oddish: 24%, levels 25 to 27
+- Poochyena: 19%, level 25
+- Marill: 14%, levels 25 to 27
 - Absol: 8%, levels 25 to 27
+- Karrablast: 5%, levels 25 to 27
+- Kecleon: 1%, level 25
+- Seedot: 1%, level 25
+
+## Wild Pokémon: In the grass, evening
+- Mightyena: 28%, levels 25 to 27
+- Oddish: 24%, levels 25 to 27
+- Poochyena: 19%, level 25
+- Marill: 14%, levels 25 to 27
+- Absol: 8%, levels 25 to 27
+- Shelmet: 5%, levels 25 to 27
+- Kecleon: 1%, level 25
+- Seedot: 1%, level 25
+
+## Wild Pokémon: In the grass, night
+- Mightyena: 28%, levels 25 to 27
+- Oddish: 24%, levels 25 to 27
+- Poochyena: 19%, level 25
+- Marill: 14%, levels 25 to 27
+- Absol: 8%, levels 25 to 27
+- Shelmet: 5%, levels 25 to 27
+- Goomy: 1%, levels 25 to 27
 - Kecleon: 1%, level 25
 - Seedot: 1%, level 25
 
 ## Wild Pokémon: Surfing
-- Marill: 99%, levels 5 to 35
+- Marill: 94%, levels 5 to 35
+- Stunfisk: 5%, levels 5 to 35
 - Goldeen: 1%, levels 20 to 30
 
 ## Wild Pokémon: Old Rod

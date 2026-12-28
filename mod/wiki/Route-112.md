@@ -12,9 +12,14 @@ Team Magma grunts block the cable car station and won't let anyone pass until th
 
 The west side leads to [[Lavaridge Town]], but you can only get there by coming down [[Jagged Pass]].
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning, evening and night
 - Numel: 75%, levels 14 to 16
 - Marill: 25%, levels 14 to 16
+
+## Wild Pokémon: In the grass, day
+- Numel: 74%, levels 14 to 16
+- Marill: 24%, levels 14 to 16
+- Pansear: 2%, levels 14 to 16
 
 ## Trainers
 - Hiker Brice: Numel (level 17), Machop (level 17)

@@ -14,16 +14,19 @@ The rest of the route is open sea. With Surf, head north to Route 105, which car
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod
-- Magikarp: 70%, levels 5 to 10
-- Tentacool: 30%, levels 5 to 10
+- Magikarp: 66%, levels 5 to 10
+- Tentacool: 28%, levels 5 to 10
+- Binacle: 5%, levels 5 to 10
 
 ## Wild Pokémon: Good Rod
-- Magikarp: 60%, levels 10 to 30
-- Tentacool: 20%, levels 10 to 30
-- Wailmer: 20%, levels 10 to 30
+- Magikarp: 57%, levels 10 to 30
+- Tentacool: 19%, levels 10 to 30
+- Wailmer: 19%, levels 10 to 30
+- Binacle: 5%, levels 10 to 30
 
 ## Wild Pokémon: Super Rod
-- Wailmer: 100%, levels 20 to 45
+- Wailmer: 95%, levels 20 to 45
+- Binacle: 5%, levels 20 to 45
 
 ## Trainers
 - Swimmer♂ Douglas: Tentacool (level 24), Tentacool (level 24)

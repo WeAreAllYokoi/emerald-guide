@@ -8,7 +8,15 @@ From Rustboro, you need Surf to get far. You can also come out of Meteor Falls i
 
 A hidden Heart Scale lies on the route. The Move Tutor in [[Fallarbor Town]] takes one for each move he teaches, so it's worth finding.
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning and day
+- Taillow: 39%, levels 23 to 25
+- Swablu: 29%, levels 23 to 25
+- Swellow: 10%, level 25
+- Jigglypuff: 10%, levels 24 to 25
+- Wingull: 10%, levels 24 to 26
+- Mienfoo: 2%, levels 23 to 26
+
+## Wild Pokémon: In the grass, evening and night
 - Taillow: 40%, levels 23 to 25
 - Swablu: 30%, levels 23 to 25
 - Swellow: 10%, level 25

@@ -12,14 +12,22 @@ You need Surf to cross the river from here, but you can walk to the far side fro
 
 Once you become Champion, a cave opens on the far side of the river.
 
-## Wild Pokémon: In the grass
-- Poochyena: 60%, levels 2 to 4
-- Wingull: 20%, levels 2 to 4
-- Zigzagoon: 20%, levels 3 to 4
+## Wild Pokémon: In the grass, morning and day
+- Poochyena: 57%, levels 2 to 4
+- Wingull: 19%, levels 2 to 4
+- Zigzagoon: 19%, levels 3 to 4
+- Fletchling: 5%, levels 2 to 4
+
+## Wild Pokémon: In the grass, evening and night
+- Poochyena: 57%, levels 2 to 4
+- Wingull: 19%, levels 2 to 4
+- Zigzagoon: 19%, levels 3 to 4
+- Shinx: 5%, levels 2 to 4
 
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Buizel: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

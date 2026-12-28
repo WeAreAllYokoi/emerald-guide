@@ -19,8 +19,9 @@ Go north to [[Route 119]] to continue the story.
 - Kecleon: 1%, level 25
 
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Buizel: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

@@ -8,9 +8,15 @@ Surf to the ship and step onto the deck. You can search the cabins and the Capta
 
 The route carries on east to Route 109, the beach below [[Slateport City]]. Mr. Briney's boat crosses here too, before you have Surf.
 
-## Wild Pokémon: Surfing
+## Wild Pokémon: Surfing, morning, day and evening
 - Tentacool: 60%, levels 5 to 35
 - Wingull: 35%, levels 10 to 30
+- Pelipper: 5%, levels 25 to 30
+
+## Wild Pokémon: Surfing, night
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Frillish: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

@@ -10,9 +10,10 @@ If you want the berry, ask the man before you set out, since the island comes an
 - Wynaut: 100%, levels 5 to 50
 
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+- Tentacool: 59%, levels 5 to 35
+- Wingull: 34%, levels 10 to 30
 - Pelipper: 5%, levels 25 to 30
+- Tatsugiri: 2%, levels 5 to 35
 
 ## Wild Pokémon: Old Rod
 - Magikarp: 70%, levels 5 to 10

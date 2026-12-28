@@ -28,6 +28,10 @@ These are some of the hardest wild Pokémon to meet in the grass. The number is 
 
 Feebas is rare in another way: it bites on only six water tiles of [[Route 119]].
 
+## Times of day
+
+Some wild Pokémon only come out at certain times. Morning is from 6 AM to 10 AM, day from 10 AM to 7 PM, evening from 7 PM to 8 PM and night from 8 PM to 6 AM. The clock in your room shows the time in the game.
+
 ## The best Pokémon
 
 There's no single best Pokémon. A strong team has different types, so that one Pokémon covers another's weaknesses. These are strong and worth raising:

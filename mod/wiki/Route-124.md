@@ -8,23 +8,34 @@ The Treasure Hunter's house is on the southeast island. Inside, he trades one sh
 
 The dark water is deep, and you can't dive at first. Beat the Mossdeep Gym, help Steven at the Space Center, then get HM08 Dive from Steven's house. After that you can dive at the dark patches. The seafloor is a route of its own, and it holds hidden items.
 
-## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+## Wild Pokémon: Surfing, morning, day and evening
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Finizen: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
+## Wild Pokémon: Surfing, night
+- Tentacool: 54%, levels 5 to 35
+- Wingull: 32%, levels 10 to 30
+- Finneon: 5%, levels 5 to 35
+- Finizen: 5%, levels 5 to 35
+- Pelipper: 4%, levels 25 to 30
+
 ## Wild Pokémon: Old Rod
-- Magikarp: 70%, levels 5 to 10
-- Tentacool: 30%, levels 5 to 10
+- Magikarp: 66%, levels 5 to 10
+- Tentacool: 28%, levels 5 to 10
+- Clauncher: 5%, levels 5 to 10
 
 ## Wild Pokémon: Good Rod
-- Magikarp: 60%, levels 10 to 30
-- Tentacool: 20%, levels 10 to 30
-- Wailmer: 20%, levels 10 to 30
+- Magikarp: 57%, levels 10 to 30
+- Tentacool: 19%, levels 10 to 30
+- Wailmer: 19%, levels 10 to 30
+- Clauncher: 5%, levels 10 to 30
 
 ## Wild Pokémon: Super Rod
-- Wailmer: 60%, levels 25 to 45
-- Sharpedo: 40%, levels 30 to 35
+- Wailmer: 57%, levels 25 to 45
+- Sharpedo: 38%, levels 30 to 35
+- Clauncher: 5%, levels 25 to 45
 
 ## Wild Pokémon: Underwater
 - Clamperl: 65%, levels 20 to 35

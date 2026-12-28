@@ -8,7 +8,13 @@ Walk up to the wall with the emblem and it opens. The cave has several floors, a
 
 On the deepest floor, talk to Maxie at the altar. He uses the Blue Orb to wake Groudon, and Groudon breaks free and leaves. Maxie then battles you with Mightyena, Crobat and Camerupt at levels 37 to 39. After you win, he goes after Groudon. Your next stop is [[Slateport City]], where Captain Stern is outside the Harbor.
 
-## Wild Pokémon: Walking
+## Wild Pokémon: Walking (1F, 4F)
+- Geodude: 54%, levels 27 to 30
+- Torkoal: 30%, levels 28 to 30
+- Graveler: 15%, levels 30 to 33
+- Larvesta: 1%, levels 27 to 33
+
+## Wild Pokémon: Walking (2F 1R, 2F 2R, 2F 3R, 3F 1R, 3F 2R, 3F 3R)
 - Geodude: 55%, levels 27 to 30
 - Torkoal: 30%, levels 28 to 30
 - Graveler: 15%, levels 30 to 33

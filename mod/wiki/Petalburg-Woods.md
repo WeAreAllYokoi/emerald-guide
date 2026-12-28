@@ -8,12 +8,36 @@ Follow the path north. A Devon researcher is looking for a Shroomish when a Team
 
 Come back once you have the Stone Badge. Cut the thin trees on the east side of the path near the north exit. Behind them, a girl gives you a Miracle Seed, which boosts Grass moves while a Pokémon holds it.
 
-## Wild Pokémon: In the grass
-- Poochyena: 30%, levels 5 to 6
-- Wurmple: 25%, levels 5 to 6
-- Shroomish: 15%, levels 5 to 6
+## Wild Pokémon: In the grass, morning
+- Poochyena: 28%, levels 5 to 6
+- Wurmple: 24%, levels 5 to 6
+- Shroomish: 14%, levels 5 to 6
 - Silcoon: 10%, level 5
 - Cascoon: 10%, level 5
+- Sewaddle: 5%, levels 5 to 6
+- Taillow: 5%, levels 5 to 6
+- Slakoth: 5%, levels 5 to 6
+
+## Wild Pokémon: In the grass, day
+- Poochyena: 27%, levels 5 to 6
+- Wurmple: 22%, levels 5 to 6
+- Shroomish: 13%, levels 5 to 6
+- Silcoon: 9%, level 5
+- Cascoon: 9%, level 5
+- Sewaddle: 5%, levels 5 to 6
+- Taillow: 4%, levels 5 to 6
+- Slakoth: 4%, levels 5 to 6
+- Pansage: 2%, levels 5 to 6
+- Pansear: 2%, levels 5 to 6
+- Panpour: 2%, levels 5 to 6
+
+## Wild Pokémon: In the grass, evening and night
+- Poochyena: 28%, levels 5 to 6
+- Wurmple: 24%, levels 5 to 6
+- Shroomish: 14%, levels 5 to 6
+- Silcoon: 10%, level 5
+- Cascoon: 10%, level 5
+- Venipede: 5%, levels 5 to 6
 - Taillow: 5%, levels 5 to 6
 - Slakoth: 5%, levels 5 to 6
 

@@ -5,9 +5,10 @@ Route 129 is open sea south of [[Route 128]] and east of [[Route 130]]. Swimmers
 After you become Champion, Kyogre's cave can appear under the water here. See [[Terra and Marine Caves]].
 
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
+- Tentacool: 59%, levels 5 to 35
 - Wingull: 35%, levels 10 to 30
 - Pelipper: 4%, levels 25 to 30
+- Dondozo: 1%, levels 5 to 35
 - Wailord: 1%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

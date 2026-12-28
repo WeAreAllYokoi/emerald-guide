@@ -14,21 +14,42 @@ Team Aqua grunts stop you on the way up. At the top, Archie takes the Red Orb an
 
 After the crisis at [[Sootopolis City]], Maxie and Archie return the orbs. Go back to the summit to see it.
 
-## Wild Pokémon: Walking (1F, 2F, 3F)
+## Wild Pokémon: Walking, morning, evening and night (1F, 2F, 3F)
 - Shuppet: 100%, levels 22 to 29
 
-## Wild Pokémon: Walking (4F, 5F, 6F)
+## Wild Pokémon: Walking, day (1F, 2F, 3F)
+- Shuppet: 95%, levels 22 to 29
+- Meditite: 5%, levels 22 to 29
+
+## Wild Pokémon: Walking, morning, evening and night (4F, 5F, 6F)
 - Shuppet: 90%, levels 22 to 29
 - Duskull: 10%, levels 25 to 29
 
-## Wild Pokémon: In the grass (Exterior)
+## Wild Pokémon: Walking, day (4F, 5F, 6F)
+- Shuppet: 86%, levels 22 to 29
+- Duskull: 10%, levels 25 to 29
+- Meditite: 5%, levels 22 to 29
+
+## Wild Pokémon: In the grass, morning, evening and night (Exterior)
 - Shuppet: 60%, levels 27 to 29
 - Vulpix: 30%, levels 25 to 29
 - Wingull: 10%, levels 26 to 28
 
-## Wild Pokémon: In the grass (Summit)
+## Wild Pokémon: In the grass, day (Exterior)
+- Shuppet: 57%, levels 27 to 29
+- Vulpix: 28%, levels 25 to 29
+- Wingull: 10%, levels 26 to 28
+- Meditite: 5%, levels 25 to 29
+
+## Wild Pokémon: In the grass, morning, evening and night (Summit)
 - Shuppet: 85%, levels 24 to 30
 - Duskull: 13%, levels 26 to 30
+- Chimecho: 2%, level 28
+
+## Wild Pokémon: In the grass, day (Summit)
+- Shuppet: 81%, levels 24 to 30
+- Duskull: 12%, levels 26 to 30
+- Meditite: 5%, levels 24 to 30
 - Chimecho: 2%, level 28
 
 ## Trainers

@@ -20,13 +20,23 @@ After you win, your rival gives you the Dowsing Machine. Use it to find hidden i
 
 Once you have a bike, you can take the Cycling Road instead. It skips the grass and the wild Pokémon, but trainers wait along it. A cyclist at the south end times your run if you enter from the north on a Mach Bike.
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning and day
 - Electrike: 30%, levels 12 to 13
 - Poochyena: 20%, level 12
 - Gulpin: 15%, levels 12 to 13
 - Minun: 15%, level 13
 - Oddish: 10%, level 13
 - Wingull: 8%, level 12
+- Plusle: 2%, levels 12 to 13
+
+## Wild Pokémon: In the grass, evening and night
+- Electrike: 28%, levels 12 to 13
+- Poochyena: 19%, level 12
+- Gulpin: 14%, levels 12 to 13
+- Minun: 14%, level 13
+- Oddish: 10%, level 13
+- Wingull: 8%, level 12
+- Shinx: 5%, levels 12 to 13
 - Plusle: 2%, levels 12 to 13
 
 ## Wild Pokémon: Surfing

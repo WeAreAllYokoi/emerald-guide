@@ -14,16 +14,19 @@ Mr. Briney waits by his boat. Talk to him to sail back to [[Dewford Town]].
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod
-- Magikarp: 70%, levels 5 to 10
-- Tentacool: 30%, levels 5 to 10
+- Magikarp: 66%, levels 5 to 10
+- Tentacool: 28%, levels 5 to 10
+- Clauncher: 5%, levels 5 to 10
 
 ## Wild Pokémon: Good Rod
-- Magikarp: 60%, levels 10 to 30
-- Tentacool: 20%, levels 10 to 30
-- Wailmer: 20%, levels 10 to 30
+- Magikarp: 57%, levels 10 to 30
+- Tentacool: 19%, levels 10 to 30
+- Wailmer: 19%, levels 10 to 30
+- Clauncher: 5%, levels 10 to 30
 
 ## Wild Pokémon: Super Rod
-- Wailmer: 100%, levels 20 to 45
+- Wailmer: 95%, levels 20 to 45
+- Clauncher: 5%, levels 20 to 45
 
 ## Trainers
 - Swimmer♂ David: Tentacool (level 25), Carvanha (level 25)

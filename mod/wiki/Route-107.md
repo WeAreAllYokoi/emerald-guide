@@ -4,9 +4,15 @@ Surf east to reach Route 108 and the [[Abandoned Ship]]. The trainers here are a
 
 Before you have Surf, Mr. Briney's boat is the only way past.
 
-## Wild Pokémon: Surfing
+## Wild Pokémon: Surfing, morning, day and evening
 - Tentacool: 60%, levels 5 to 35
 - Wingull: 35%, levels 10 to 30
+- Pelipper: 5%, levels 25 to 30
+
+## Wild Pokémon: Surfing, night
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Finneon: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

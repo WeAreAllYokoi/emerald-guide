@@ -34,11 +34,37 @@ At the south end of the desert, a sealed rock hides Regirock. You can't open it 
 
 The first time, you come out here from the north end of Route 112. [[Route 113]] is to the west. The old lady in the Rest Stop heals your team for free.
 
-## Wild Pokémon: In the grass
-- Sandshrew: 35%, levels 19 to 21
-- Trapinch: 35%, levels 19 to 21
-- Baltoy: 24%, levels 19 to 21
+## Wild Pokémon: In the grass, morning
+- Sandshrew: 33%, levels 19 to 21
+- Trapinch: 33%, levels 19 to 21
+- Baltoy: 23%, levels 19 to 21
 - Cacnea: 6%, levels 20 to 22
+- Hippopotas: 5%, levels 19 to 22
+
+## Wild Pokémon: In the grass, day
+- Sandshrew: 29%, levels 19 to 21
+- Trapinch: 29%, levels 19 to 21
+- Baltoy: 20%, levels 19 to 21
+- Helioptile: 5%, levels 19 to 22
+- Dwebble: 5%, levels 19 to 22
+- Hippopotas: 5%, levels 19 to 22
+- Cacnea: 5%, levels 20 to 22
+- Maractus: 2%, levels 19 to 22
+
+## Wild Pokémon: In the grass, evening
+- Sandshrew: 33%, levels 19 to 21
+- Trapinch: 33%, levels 19 to 21
+- Baltoy: 23%, levels 19 to 21
+- Cacnea: 6%, levels 20 to 22
+- Sandile: 5%, levels 19 to 22
+
+## Wild Pokémon: In the grass, night
+- Sandshrew: 32%, levels 19 to 21
+- Trapinch: 32%, levels 19 to 21
+- Baltoy: 22%, levels 19 to 21
+- Cacnea: 5%, levels 20 to 22
+- Sandile: 5%, levels 19 to 22
+- Skorupi: 5%, levels 19 to 22
 
 ## Wild Pokémon: Surfing
 - Marill: 99%, levels 5 to 35
@@ -59,9 +85,16 @@ The first time, you come out here from the north end of Route 112. [[Route 113]]
 ## Wild Pokémon: Super Rod
 - Barboach: 100%, levels 20 to 45
 
-## Wild Pokémon: Walking (Mirage Tower 1F, Mirage Tower 2F, Mirage Tower 3F, Mirage Tower 4F)
-- Sandshrew: 50%, levels 20 to 24
-- Trapinch: 50%, levels 20 to 24
+## Wild Pokémon: Walking, morning and day (Mirage Tower 1F, Mirage Tower 2F, Mirage Tower 3F, Mirage Tower 4F)
+- Sandshrew: 48%, levels 20 to 24
+- Trapinch: 48%, levels 20 to 24
+- Golett: 5%, levels 20 to 24
+
+## Wild Pokémon: Walking, evening and night (Mirage Tower 1F, Mirage Tower 2F, Mirage Tower 3F, Mirage Tower 4F)
+- Sandshrew: 45%, levels 20 to 24
+- Trapinch: 45%, levels 20 to 24
+- Yamask: 5%, levels 20 to 24
+- Golett: 5%, levels 20 to 24
 
 ## Trainers
 - Winstrate Victor: Taillow (level 16), Zigzagoon (level 16)

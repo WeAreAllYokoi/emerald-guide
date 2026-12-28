@@ -18,9 +18,15 @@ The flutes are not used up, so you can use them again and again.
 
 The deep ash is in the grass, so you'll meet wild Pokémon while you collect it.
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning and day
 - Spinda: 70%, levels 14 to 16
 - Slugma: 25%, levels 14 to 16
+- Skarmory: 5%, level 16
+
+## Wild Pokémon: In the grass, evening and night
+- Spinda: 66%, levels 14 to 16
+- Slugma: 24%, levels 14 to 16
+- Scraggy: 5%, levels 14 to 16
 - Skarmory: 5%, level 16
 
 ## Trainers

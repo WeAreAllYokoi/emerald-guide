@@ -11,11 +11,12 @@ A side tunnel is blocked by boulders you can't move yet.
 After you beat Flannery in Lavaridge Gym, the Heat Badge lets your Pokémon use Strength outside battle. Return and move the boulders to reach the items in the side tunnel.
 
 ## Wild Pokémon: Walking
-- Numel: 30%, levels 15 to 16
-- Koffing: 25%, levels 15 to 16
-- Torkoal: 18%, levels 14 to 16
-- Machop: 15%, levels 15 to 16
+- Numel: 28%, levels 15 to 16
+- Koffing: 24%, levels 15 to 16
+- Torkoal: 17%, levels 14 to 16
+- Machop: 14%, levels 15 to 16
 - Slugma: 10%, level 15
+- Darumaka: 5%, levels 14 to 16
 - Grimer: 2%, level 14
 
 ## Items on the ground

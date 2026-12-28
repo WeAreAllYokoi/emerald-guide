@@ -18,13 +18,29 @@ Find the red switch in front of the generator and step on it. Ground moves work 
 
 When the generator stops, return to Wattson in Mauville City. He gives you TM24 Thunderbolt.
 
-## Wild Pokémon: Walking (Entrance)
-- Voltorb: 50%, levels 22 to 26
-- Magnemite: 50%, levels 22 to 26
+## Wild Pokémon: Walking, morning, day and evening (Entrance)
+- Voltorb: 45%, levels 22 to 26
+- Magnemite: 45%, levels 22 to 26
+- Joltik: 10%, levels 22 to 26
 
-## Wild Pokémon: Walking (Inside)
-- Voltorb: 49%, levels 22 to 26
-- Magnemite: 49%, levels 22 to 26
+## Wild Pokémon: Walking, night (Entrance)
+- Voltorb: 44%, levels 22 to 26
+- Magnemite: 44%, levels 22 to 26
+- Joltik: 10%, levels 22 to 26
+- Rotom: 2%, levels 22 to 26
+
+## Wild Pokémon: Walking, morning, day and evening (Inside)
+- Voltorb: 44%, levels 22 to 26
+- Magnemite: 44%, levels 22 to 26
+- Joltik: 10%, levels 22 to 26
+- Electrode: 1%, level 26
+- Magneton: 1%, level 26
+
+## Wild Pokémon: Walking, night (Inside)
+- Voltorb: 43%, levels 22 to 26
+- Magnemite: 43%, levels 22 to 26
+- Joltik: 10%, levels 22 to 26
+- Rotom: 2%, levels 22 to 26
 - Electrode: 1%, level 26
 - Magneton: 1%, level 26
 

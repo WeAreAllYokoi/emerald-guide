@@ -22,15 +22,25 @@ After you become Champion, the collapsed wall behind the Fossil Maniac's house o
 
 Follow the route south to Meteor Falls. The other side of the cave comes out on [[Route 115]], above [[Rustboro City]].
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning, evening and night
 - Swablu: 40%, levels 15 to 17
 - Lotad: 30%, levels 15 to 16
 - Lombre: 20%, levels 16 to 18
 - Seviper: 9%, levels 15 to 17
 - Nuzleaf: 1%, level 15
 
+## Wild Pokémon: In the grass, day
+- Swablu: 37%, levels 15 to 17
+- Lotad: 28%, levels 15 to 16
+- Lombre: 19%, levels 16 to 18
+- Seviper: 8%, levels 15 to 17
+- Zangoose: 5%, levels 15 to 18
+- Panpour: 2%, levels 15 to 18
+- Nuzleaf: 1%, level 15
+
 ## Wild Pokémon: Surfing
-- Marill: 99%, levels 5 to 35
+- Marill: 89%, levels 5 to 35
+- Tympole: 10%, levels 5 to 35
 - Goldeen: 1%, levels 20 to 30
 
 ## Wild Pokémon: Rock Smash
@@ -48,10 +58,22 @@ Follow the route south to Meteor Falls. The other side of the cave comes out on 
 ## Wild Pokémon: Super Rod
 - Barboach: 100%, levels 20 to 45
 
-## Wild Pokémon: Walking (Desert Underpass)
-- Ditto: 50%, levels 38 to 45
-- Whismur: 34%, levels 35 to 38
-- Loudred: 16%, levels 38 to 44
+## Wild Pokémon: Walking, morning and day (Desert Underpass)
+- Ditto: 46%, levels 38 to 45
+- Whismur: 31%, levels 35 to 38
+- Loudred: 15%, levels 38 to 44
+- Golett: 5%, levels 35 to 45
+- Sigilyph: 2%, levels 35 to 45
+- Gible: 1%, levels 35 to 45
+
+## Wild Pokémon: Walking, evening and night (Desert Underpass)
+- Ditto: 44%, levels 38 to 45
+- Whismur: 30%, levels 35 to 38
+- Loudred: 14%, levels 38 to 44
+- Yamask: 5%, levels 35 to 45
+- Golett: 5%, levels 35 to 45
+- Sigilyph: 2%, levels 35 to 45
+- Gible: 1%, levels 35 to 45
 
 ## Trainers
 - Hiker Lenny: Geodude (level 18), Machop (level 18)

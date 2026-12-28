@@ -19,20 +19,24 @@ The route is busy with trainers. Two Pokémon Breeders each carry a team of six,
 - Seedot: 1%, level 13
 
 ## Wild Pokémon: Surfing
-- Marill: 99%, levels 5 to 35
+- Marill: 94%, levels 5 to 35
+- Surskit: 5%, levels 5 to 35
 - Goldeen: 1%, levels 20 to 30
 
 ## Wild Pokémon: Old Rod
-- Magikarp: 70%, levels 5 to 10
-- Goldeen: 30%, levels 5 to 10
+- Magikarp: 66%, levels 5 to 10
+- Goldeen: 28%, levels 5 to 10
+- Chewtle: 5%, levels 5 to 10
 
 ## Wild Pokémon: Good Rod
-- Magikarp: 60%, levels 10 to 30
-- Goldeen: 20%, levels 10 to 30
-- Corphish: 20%, levels 10 to 30
+- Magikarp: 57%, levels 10 to 30
+- Goldeen: 19%, levels 10 to 30
+- Corphish: 19%, levels 10 to 30
+- Chewtle: 5%, levels 10 to 30
 
 ## Wild Pokémon: Super Rod
-- Corphish: 100%, levels 20 to 45
+- Corphish: 95%, levels 20 to 45
+- Chewtle: 5%, levels 20 to 45
 
 ## Trainers
 - Pokémon Breeder Isaac: Whismur (level 11), Zigzagoon (level 11), Aron (level 11), Poochyena (level 11), Taillow (level 11), Makuhita (level 11)

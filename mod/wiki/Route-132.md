@@ -11,8 +11,9 @@ You need a Pokémon that knows Dig, plus a Wailord and a Relicanth, before you d
 The trainers here are in their early 30s. Fisherman Ronald has a Magikarp and five Gyarados, so bring an Electric or Rock move. Black Belt Kiyo's Hariyama is level 34 and hits hard.
 
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Skrelp: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

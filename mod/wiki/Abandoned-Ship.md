@@ -12,7 +12,7 @@ Six cabins are down there. Two are open. The other four are locked, and the keys
 
 One locked cabin also holds a Luxury Ball, which makes a caught Pokémon become friendly faster.
 
-## Wild Pokémon: Surfing
+## Wild Pokémon: Surfing (Hidden Floor Corridors)
 - Tentacool: 99%, levels 5 to 35
 - Tentacruel: 1%, levels 30 to 35
 
@@ -27,6 +27,15 @@ One locked cabin also holds a Luxury Ball, which makes a caught Pokémon become 
 ## Wild Pokémon: Super Rod
 - Tentacool: 80%, levels 25 to 35
 - Tentacruel: 20%, levels 20 to 35
+
+## Wild Pokémon: Surfing, morning, day and evening (Rooms B1F)
+- Tentacool: 99%, levels 5 to 35
+- Tentacruel: 1%, levels 30 to 35
+
+## Wild Pokémon: Surfing, night (Rooms B1F)
+- Tentacool: 94%, levels 5 to 35
+- Frillish: 5%, levels 5 to 35
+- Tentacruel: 1%, levels 30 to 35
 
 ## Trainers
 - Tuber Charlie: Marill (level 26)

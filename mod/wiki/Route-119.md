@@ -28,16 +28,42 @@ Two invisible Kecleon are near the exit to Fortree City. Once you have the Devon
 
 Feebas lives in six water tiles on this route. Only about half the bites there are Feebas, so fish each tile a few times. The tiles change when the trend in [[Dewford Town]] does.
 
-## Wild Pokémon: In the grass
+## Wild Pokémon: In the grass, morning
 - Zigzagoon: 30%, levels 25 to 27
 - Linoone: 30%, levels 25 to 27
 - Oddish: 30%, levels 24 to 27
 - Tropius: 9%, levels 25 to 27
 - Kecleon: 1%, level 25
 
+## Wild Pokémon: In the grass, day
+- Zigzagoon: 28%, levels 25 to 27
+- Linoone: 28%, levels 25 to 27
+- Oddish: 28%, levels 24 to 27
+- Tropius: 9%, levels 25 to 27
+- Carnivine: 5%, levels 24 to 27
+- Kecleon: 1%, level 25
+
+## Wild Pokémon: In the grass, evening
+- Zigzagoon: 28%, levels 25 to 27
+- Linoone: 28%, levels 25 to 27
+- Oddish: 28%, levels 24 to 27
+- Tropius: 9%, levels 25 to 27
+- Venipede: 5%, levels 24 to 27
+- Kecleon: 1%, level 25
+
+## Wild Pokémon: In the grass, night
+- Zigzagoon: 27%, levels 25 to 27
+- Linoone: 27%, levels 25 to 27
+- Oddish: 27%, levels 24 to 27
+- Tropius: 8%, levels 25 to 27
+- Venipede: 5%, levels 24 to 27
+- Croagunk: 5%, levels 24 to 27
+- Kecleon: 1%, level 25
+
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+- Tentacool: 57%, levels 5 to 35
+- Wingull: 33%, levels 10 to 30
+- Basculin: 5%, levels 5 to 35
 - Pelipper: 5%, levels 25 to 30
 
 ## Wild Pokémon: Old Rod

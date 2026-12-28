@@ -29,9 +29,14 @@ TM26 Earthquake is near the entrance to the last room. Take it, then walk south 
 ## Wild Pokémon: Super Rod
 - Wailmer: 100%, levels 20 to 45
 
-## Wild Pokémon: Walking
+## Wild Pokémon: Walking (Room 1, Room 2, Room 3, Room 4, Room 5, Room 8)
 - Zubat: 90%, levels 28 to 35
 - Golbat: 10%, levels 33 to 36
+
+## Wild Pokémon: Walking (Room 6, Room 7)
+- Zubat: 86%, levels 28 to 35
+- Golbat: 10%, levels 33 to 36
+- Tynamo: 5%, levels 28 to 36
 
 ## Trainers
 - Team Aqua Grunt: Poochyena (level 36)

@@ -9,9 +9,10 @@ Team Aqua's stolen submarine is under the route, at the cave entrance. Dive and 
 When you come back up, Archie and Maxie are there, and Steven arrives. Steven says the rain is spreading from [[Sootopolis City]] and flies off. Sootopolis has no land entrance, so dive on [[Route 126]] to get into the city.
 
 ## Wild Pokémon: Surfing
-- Tentacool: 60%, levels 5 to 35
-- Wingull: 35%, levels 10 to 30
+- Tentacool: 59%, levels 5 to 35
+- Wingull: 34%, levels 10 to 30
 - Pelipper: 5%, levels 25 to 30
+- Alomomola: 2%, levels 5 to 35
 
 ## Wild Pokémon: Old Rod
 - Magikarp: 70%, levels 5 to 10

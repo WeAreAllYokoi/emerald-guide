@@ -16,7 +16,16 @@ You start in the south. The Mach Bike gets you up the slope in the west to the n
 
 The southeast side is closed for construction until you become Champion. After that, the workers leave and the expansion opens. The Pokémon beyond it come from outside Hoenn, so it's worth a second visit.
 
-## Wild Pokémon: In the grass (North)
+## Wild Pokémon: In the grass, morning and day (North)
+- Phanpy: 30%, levels 27 to 29
+- Oddish: 30%, levels 27 to 29
+- Natu: 15%, levels 27 to 29
+- Gloom: 15%, levels 29 to 31
+- Xatu: 5%, levels 29 to 31
+- Heracross: 5%, levels 27 to 29
+- Chimchar: 1%, levels 27 to 31
+
+## Wild Pokémon: In the grass, evening and night (North)
 - Phanpy: 30%, levels 27 to 29
 - Oddish: 30%, levels 27 to 29
 - Natu: 15%, levels 27 to 29
@@ -40,7 +49,16 @@ The southeast side is closed for construction until you become Champion. After t
 ## Wild Pokémon: Rock Smash (Northeast)
 - Shuckle: 100%, levels 20 to 40
 
-## Wild Pokémon: In the grass (Northwest)
+## Wild Pokémon: In the grass, morning and day (Northwest)
+- Rhyhorn: 30%, levels 27 to 29
+- Oddish: 30%, levels 27 to 29
+- Doduo: 15%, levels 27 to 29
+- Gloom: 15%, levels 29 to 31
+- Dodrio: 5%, levels 29 to 31
+- Pinsir: 5%, levels 27 to 29
+- Piplup: 1%, levels 27 to 31
+
+## Wild Pokémon: In the grass, evening and night (Northwest)
 - Rhyhorn: 30%, levels 27 to 29
 - Oddish: 30%, levels 27 to 29
 - Doduo: 15%, levels 27 to 29
@@ -64,7 +82,28 @@ The southeast side is closed for construction until you become Champion. After t
 - Goldeen: 80%, levels 25 to 35
 - Seaking: 20%, levels 25 to 40
 
-## Wild Pokémon: In the grass (South)
+## Wild Pokémon: In the grass, morning (South)
+- Oddish: 40%, levels 25 to 27
+- Girafarig: 20%, levels 25 to 27
+- Natu: 10%, level 25
+- Doduo: 10%, level 25
+- Wobbuffet: 10%, levels 27 to 29
+- Gloom: 5%, level 25
+- Pikachu: 5%, levels 25 to 27
+- Turtwig: 1%, levels 25 to 29
+
+## Wild Pokémon: In the grass, day (South)
+- Oddish: 39%, levels 25 to 27
+- Girafarig: 19%, levels 25 to 27
+- Natu: 10%, level 25
+- Doduo: 10%, level 25
+- Wobbuffet: 10%, levels 27 to 29
+- Gloom: 5%, level 25
+- Pikachu: 5%, levels 25 to 27
+- Bouffalant: 2%, levels 25 to 29
+- Turtwig: 1%, levels 25 to 29
+
+## Wild Pokémon: In the grass, evening and night (South)
 - Oddish: 40%, levels 25 to 27
 - Girafarig: 20%, levels 25 to 27
 - Natu: 10%, level 25
@@ -112,7 +151,8 @@ The southeast side is closed for construction until you become Champion. After t
 - Pikachu: 5%, levels 25 to 27
 
 ## Wild Pokémon: Surfing (Southwest)
-- Psyduck: 100%, levels 20 to 35
+- Psyduck: 95%, levels 20 to 35
+- Stunfisk: 5%, levels 20 to 35
 
 ## Items on the ground
 - Calcium

@@ -12,10 +12,18 @@ When you first pass, a Team Magma grunt guards a sealed rock wall. You can battl
 
 The emblem is on [[Mt. Pyre]]. After the orbs are stolen, an old woman at the summit gives it to you. Bring it back and walk up to the wall. The wall opens, and the way into the [[Team Magma Hideout]] is clear.
 
-## Wild Pokémon: In the grass
-- Numel: 55%, levels 20 to 22
-- Machop: 25%, levels 20 to 22
-- Spoink: 20%, levels 20 to 22
+## Wild Pokémon: In the grass, morning, evening and night
+- Numel: 52%, levels 20 to 22
+- Machop: 24%, levels 20 to 22
+- Spoink: 19%, levels 20 to 22
+- Darumaka: 5%, levels 20 to 22
+
+## Wild Pokémon: In the grass, day
+- Numel: 50%, levels 20 to 22
+- Machop: 22%, levels 20 to 22
+- Spoink: 18%, levels 20 to 22
+- Darumaka: 5%, levels 20 to 22
+- Meditite: 5%, levels 20 to 22
 
 ## Trainers
 - Team Magma Grunt: Poochyena (level 22), Numel (level 22)

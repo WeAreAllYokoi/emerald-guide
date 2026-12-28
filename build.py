@@ -7,7 +7,6 @@ usage: python build.py <Emerald Expansion checkout>
 import json
 import re
 import sys
-from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
 
@@ -20,6 +19,7 @@ CREDIT = (
     "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
 )
 CC = "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+TIMES = ("Morning", "Day", "Evening", "Night")
 OUTDOORS = ("MAP_TYPE_ROUTE", "MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_OCEAN_ROUTE")
 
 
@@ -49,8 +49,15 @@ class Game:
         self.parties = dict(re.findall(r"=== (TRAINER_\w+) ===\n(.*?)(?=\n=== |\Z)", party, re.S))
         group = json.loads(self.read("src/data/wild_encounters.json"))["wild_encounter_groups"][0]
         self.rates = {field["type"]: field for field in group["fields"]}
-        # Where a map has several, the game starts with the first
-        self.encounters = {entry["map"]: entry for entry in reversed(group["encounters"]) if "map" in entry}
+        self.encounters = {}
+        for entry in group["encounters"]:
+            label, _, time = entry["base_label"].rpartition("_")
+            if time not in TIMES:
+                label, time = entry["base_label"], TIMES[0]
+            # Where a map has several, the game starts with the first
+            first, times = self.encounters.setdefault(entry["map"], (label, {}))
+            if label == first:
+                times.setdefault(time, {}).update(entry)
         self.species = {}
         for file in sorted((root / "src/data/pokemon/species_info").glob("*.h")):
             for symbol, body in re.findall(
@@ -76,20 +83,40 @@ class Game:
         return self.species.get(symbol) or words(symbol, "SPECIES_")
 
 
-def wild_list(game: Game, kind: str, entry: dict, slots) -> str:
-    """The Pokémon in some of an encounter's slots, the likeliest first."""
-    rates = game.rates[kind]["encounter_rates"]
-    total = sum(rates[slot] for slot in slots)
+def wild_list(game: Game, kind: str, table: dict, rod: str | None = None) -> str:
+    """The Pokémon in one of a map's tables, or the ones a rod catches there, the likeliest first."""
+    mons, rates = table["mons"], game.rates[kind]
+    if any("chance" in mon for mon in mons):
+        # In hundredths, as the game keeps them, so that equal chances also round the same
+        slots = [(mon, round(100 * mon["chance"])) for mon in mons if "chance" in mon and mon.get("rod") == rod]
+    else:
+        places = rates["groups"][rod] if rod else range(len(mons))
+        slots = [(mons[at], rates["encounter_rates"][at]) for at in places if at < len(mons)]
+    slots = [(mon, chance) for mon, chance in slots if mon["species"] != "SPECIES_NONE"]
+    total = sum(chance for _, chance in slots)
     found = {}
-    for slot in slots:
-        mon = entry[kind]["mons"][slot]
+    for mon, slot_chance in slots:
         chance, low, high = found.get(mon["species"], (0, 100, 0))
-        found[mon["species"]] = (chance + rates[slot], min(low, mon["min_level"]), max(high, mon["max_level"]))
+        found[mon["species"]] = (chance + slot_chance, min(low, mon["min_level"]), max(high, mon["max_level"]))
     lines = []
     for species, (chance, low, high) in sorted(found.items(), key=lambda pair: -pair[1][0]):
         levels = f"level {low}" if low == high else f"levels {low} to {high}"
-        lines.append(f"- {game.pokemon(species)}: {round(100 * chance / total)}%, {levels}")
+        lines.append(f"- {game.pokemon(species)}: {round(100 * chance / total) or 'under 1'}%, {levels}")
     return "\n".join(lines)
+
+
+def timed_lists(game: Game, times: dict, kind: str, rod: str | None = None) -> list[tuple[str, str]]:
+    """A map's lists for one way of finding Pokémon, each with the times it's used, or no times if that's all day."""
+    same = {}
+    for time in TIMES:
+        # The game uses the morning's list at a time that has none of its own
+        entry = times[time] if kind in times.get(time, {}) else times.get(TIMES[0], {})
+        if kind in entry:
+            same.setdefault(wild_list(game, kind, entry[kind], rod), []).append(time.lower())
+    return [
+        ("" if len(used) == len(TIMES) else " and ".join(filter(None, (", ".join(used[:-1]), used[-1]))), text)
+        for text, used in same.items()
+    ]
 
 
 def place(name: str, title: str) -> str:
@@ -105,26 +132,25 @@ def wild_sections(game: Game, title: str, maps: list[str]) -> list[tuple[str, st
     places = {}
     for name in maps:
         data = game.map(name)
-        entry = game.encounters.get(data["id"])
-        if not entry:
-            continue
+        _, times = game.encounters.get(data["id"], ("", {}))
         ways = [
-            ("In the grass" if data["map_type"] in OUTDOORS else "Walking", "land_mons", range(12)),
-            ("Underwater" if data["map_type"] == "MAP_TYPE_UNDERWATER" else "Surfing", "water_mons", range(5)),
-            ("Rock Smash", "rock_smash_mons", range(5)),
+            ("In the grass" if data["map_type"] in OUTDOORS else "Walking", "land_mons", None),
+            ("Underwater" if data["map_type"] == "MAP_TYPE_UNDERWATER" else "Surfing", "water_mons", None),
+            ("Rock Smash", "rock_smash_mons", None),
         ]
-        ways += [(words(rod), "fishing_mons", slots) for rod, slots in game.rates["fishing_mons"]["groups"].items()]
-        for way, kind, slots in ways:
-            if kind in entry:
-                places.setdefault((way, wild_list(game, kind, entry, slots)), []).append(name)
-    lists = Counter(way for way, _ in places)
+        ways += [(words(rod), "fishing_mons", rod) for rod in game.rates["fishing_mons"]["groups"]]
+        for way, kind, rod in ways:
+            for time, text in timed_lists(game, times, kind, rod):
+                places.setdefault((way, time, text), []).append(name)
+    floors = {}
+    for (way, _, _), names in places.items():
+        floors.setdefault(way, set()).add(tuple(names))
     sections = []
-    for (way, text), names in places.items():
+    for (way, time, text), names in places.items():
         elsewhere = any(place(name, title) == place(name, "") for name in names if "Underwater" not in name)
         where = ", ".join(filter(None, (place(name, title) for name in names)))
-        sections.append(
-            (f"Wild Pokémon: {way}" + (f" ({where})" if where and (lists[way] > 1 or elsewhere) else ""), text)
-        )
+        heading = f"Wild Pokémon: {way}, {time}" if time else f"Wild Pokémon: {way}"
+        sections.append((f"{heading} ({where})" if where and (len(floors[way]) > 1 or elsewhere) else heading, text))
     return sections
 
 
